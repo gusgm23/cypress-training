@@ -1,0 +1,20 @@
+{
+    "name": "gusgm23",
+    "email": "gusgm23@yopmail.com",
+    "password": "123456",
+    "title": "Mr",
+    "birth_date": "10",
+    "birth_month": "May",
+    "birth_year": "1990",
+    "firstname": "Gustavo",
+    "lastname": "Gonzales",
+    "company": "Google",
+    "address1": "Calle 1",
+    "address2": "Calle 2",
+    "country": "Bolivia",
+    "zipcode": "0000",
+    "state": "Cbba",
+    "city": "Cbba",
+    "mobile_number": "1234567890"
+}
+
